@@ -72,3 +72,7 @@ they are ordinary constant data.
 - Not implemented yet: TrueType/CFF outline rendering, signed distance fields,
   colour glyphs, complex text shaping (ligatures, Indic scripts) and font
   fallback chains.
+
+## Namespace
+
+`#include <TinyFonts.h>` adds `using namespace tinyfonts;`, so you can write `Lato16` directly. To keep the names qualified, define `TINYFONTS_NO_USING_NAMESPACE` before the include and write `tinyfonts::Lato16`.
