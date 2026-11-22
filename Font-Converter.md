@@ -1,5 +1,3 @@
-# Font converter
-
 `tools/tinyfonts_convert.py` runs on your development machine. It rasterizes a
 TrueType or OpenType font at one pixel size and bit depth, extracts metrics and
 kerning, and writes a C header with the font as a `PROGMEM` byte array.

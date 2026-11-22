@@ -1,5 +1,3 @@
-# TinyGPU
-
 TinyFonts works with [TinyGPU](https://github.com/pschatzmann/TinyGPU) in two
 ways: an example sketch that runs on desktop and ESP32, and an optional
 integration header.

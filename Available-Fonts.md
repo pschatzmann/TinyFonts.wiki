@@ -1,5 +1,3 @@
-# Available fonts
-
 The fonts below are generated with `tools/tinyfonts_convert.py` and ship with the
 library in `src/TinyFonts/Fonts/`. Include them with `#include <TinyFonts/Fonts/Lato16.h>`. To include all of them, use `#include <TinyFonts/Fonts/Fonts.h>`. Unused fonts add nothing to the compiled sketch. Each font is one header file that defines a `tinyfonts::Font`
 object with the same name as the file. All use 2 bits per pixel.

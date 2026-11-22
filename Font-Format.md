@@ -1,5 +1,3 @@
-# Font format
-
 Each generated font is one binary blob. All multi-byte integers are
 little-endian. The authoritative definition is the comment in
 [src/TinyFonts/format.h](https://github.com/pschatzmann/TinyFonts/blob/main/src/TinyFonts/format.h).

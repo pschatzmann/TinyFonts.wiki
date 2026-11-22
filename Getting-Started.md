@@ -1,5 +1,3 @@
-# Getting started
-
 This page shows the runtime API. To create the font data, see
 [converter.md](Font-Converter).
 

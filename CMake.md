@@ -1,5 +1,3 @@
-# CMake
-
 TinyFonts is a header-only library. The CMake project provides an
 `INTERFACE` target, `TinyFonts::TinyFonts`, plus install rules and a package
 config file.

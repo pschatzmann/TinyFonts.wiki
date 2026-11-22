@@ -1,5 +1,3 @@
-# Quick start
-
 This page takes you from a TTF file to text on screen in two steps. Installation
 is covered in the [README](Home#installation).
 
