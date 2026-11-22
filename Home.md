@@ -35,6 +35,7 @@ requirements.
 
 ## Documentation
 
+- [Class documentation](https://pschatzmann.github.io/TinyFonts/): Doxygen API reference for all classes and functions
 - [Quick start](Quick-Start): from a TTF file to text on screen
 - [Getting started](Getting-Started): the runtime API, measuring, clipping and limits
 - [Font converter](Font-Converter): options, character sets, sizes and kerning
@@ -47,4 +48,4 @@ requirements.
 
 TinyFonts is licensed under the Apache License 2.0. See [LICENSE](https://github.com/pschatzmann/TinyFonts/blob/main/LICENSE).
 
-The generated fonts have their own licences; see [docs/fonts.md](Available-Fonts).
+The generated fonts have their own licences; see [Available fonts](Available-Fonts).
