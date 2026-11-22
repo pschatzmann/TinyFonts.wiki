@@ -27,7 +27,7 @@ class MyDisplay : public tinyfonts::FontDisplay {
 };
 
 MyDisplay display;
-tinyfonts::TextRenderer text(Lato16, display);
+tinyfonts::TextRenderer text(tinyfonts::Lato16, display);
 text.drawText(0, 0, "Grüße, TinyFonts!");
 text.drawText(0, 40, "A longer paragraph that wraps", 120);
 ```

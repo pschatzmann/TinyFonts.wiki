@@ -31,7 +31,7 @@ that use it:
 #include <TinyFonts/Integrations/TinyGPU.h>
 #include <TinyFonts/Fonts/Lato16.h>
 
-tinyfonts::TinyGPUFont<RGB565> lato16(Lato16);   // a tinygpu::IFont
+tinyfonts::TinyGPUFont<RGB565> lato16(tinyfonts::Lato16);   // a tinygpu::IFont
 framebuffer.setFont(lato16);
 framebuffer.drawText(8, 8, "Grüße", RGB565::fromRGB(255, 255, 0));
 lato16.drawWrapped(framebuffer, 8, 40, 200, "Word wrapping",

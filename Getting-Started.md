@@ -21,7 +21,7 @@ class MyDisplay : public tinyfonts::FontDisplay {
 };
 
 MyDisplay display;
-tinyfonts::TextRenderer text(Lato12, display);
+tinyfonts::TextRenderer text(tinyfonts::Lato12, display);
 
 text.drawText(0, 0, "Hello, TinyFonts!");            // \n starts a new line
 text.drawText(0, 40, "A longer paragraph ...", 120);  // wrapped to 120 px
@@ -36,7 +36,7 @@ height and line count.
 
 ```cpp
 const char* s = "Grüße";
-tinyfonts::TextBox box = tinyfonts::measureText(Lato12, s, s + strlen(s), 120);
+tinyfonts::TextBox box = tinyfonts::measureText(tinyfonts::Lato12, s, s + strlen(s), 120);
 // box.width, box.height, box.lines
 ```
 
